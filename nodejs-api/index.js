@@ -3,7 +3,7 @@ const app = express();
 const VERSION = "uat-v0.0.1"
 
 app.get('/', (req, res) => {
-    res.send(`Hello from nodejs-api ${VERSION}`)
+    res.send({message: `Hello from nodejs-api ${VERSION}`} )
 })
 
 app.listen(3000, () => console.log(`nodejs-api ${VERSION} on port 3000`))
