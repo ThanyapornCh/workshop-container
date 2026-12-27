@@ -1,0 +1,18 @@
+services:
+  api-v1:
+    image: ${DOCKER_USER}/nodejs-api:uat-v0.0.1
+    ports:
+      - "3001:3000"
+    restart: unless-stopped
+
+  api-v2:
+    image: ${DOCKER_USER}/nodejs-api:uat-v0.0.2
+    ports:
+      - "3002:3000"
+    restart: unless-stopped
+
+  nginx:
+    image: ${DOCKER_USER}/nginx:uat-v0.0.1
+    ports:
+      - "8080:80"
+    restart: unless-stopped
